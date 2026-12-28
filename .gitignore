@@ -1,0 +1,72 @@
+# deps / build output
+node_modules/
+app/dist/
+app/dist-electron/
+app/release/
+app/build-resources/
+website/dist/
+website/.output/
+website/node_modules/
+# python
+engine/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# misc
+.DS_Store
+*.log
+app/.env.local
+website/.env.local
+Vola-*.dmg
+*.exe
+# Downloaded Piper TTS voice model (~60 MB, re-downloadable; videos are tracked)
+marketing/voice/
+
+website/.wrangler/
+
+engine/eval-results.json
+marketing/remotion/node_modules/
+marketing/remotion/build/
+marketing/remotion/public/audio/
+
+.env*
+!.env.example
+
+tools/rb-test-kit/.venv/
+
+# Large installer binaries — served by the website, kept out of git
+website/public/downloads/*.dmg
+website/public/downloads/*.exe
+
+# Outreach lists contain third-party emails — local only, never public
+marketing/dj-outreach*.csv
+marketing/email-drafts/
+
+# Business/internal material: kept local only, never published (repo is public for downloads/code)
+marketing/
+legal/
+docs/plan/
+docs/handoff-*/
+docs/research/
+docs/ui-review/
+docs/build-history.md
+docs/cleanup-*.md
+docs/design-audit.md
+docs/github.md
+docs/launch-audit-*.md
+docs/qa-pass*.md
+docs/red-flags.md
+docs/reviewer-*.md
+docs/test-report.md
+docs/payments*.md
+docs/performance.md
+docs/bpm-diagnosis.md
+docs/ig-reference-analysis.md
+docs/reel-skills-research.md
+docs/video-tts-research.md
+PROGRESS.md
+NEEDS_OWNER.md
+LAUNCH_CHECKLIST.md
+TESTING.md
+docs/paddle-setup.md
+docs/real-track-eval.md
